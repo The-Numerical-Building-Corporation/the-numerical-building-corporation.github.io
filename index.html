@@ -54,13 +54,13 @@
     </section>
 
     <section class="sec">
-        <h2 class="sh"><span class="num">1.0</span>Method</h2>
+        <h2 class="sh">Method</h2>
         <p>Most energy analysis is estimated from default tables: typical efficiencies, typical U&#8209;values, typical schedules. We measure. Equipment under real operating conditions, the building's own sensors and meters, and the envelope where it matters all go into a physics model of your site.</p>
         <p>Every figure states its data basis (utility bills, interval meters, BMS, site measurement, or public filings), carries an explicit uncertainty range that tightens as real evidence arrives, and links back to the underlying source documents. When a number is too uncertain to bet capital on, the model states that plainly and identifies the lowest-cost measurement or document that resolves it.</p>
     </section>
 
     <section class="sec">
-        <h2 class="sh"><span class="num">2.0</span>How the engine works</h2>
+        <h2 class="sh">How the engine works</h2>
     <section class="walkthrough" data-animate aria-roledescription="carousel" aria-label="How the engine works">
         <div class="steps-nav" role="tablist" aria-label="How the engine works">
             <button class="step-tab active" type="button" role="tab" data-step="0"><span class="step-num">1</span> Ingest<span class="step-progress"></span></button>
@@ -72,8 +72,39 @@
         <div class="step-panels">
             <!-- Step 1: Ingest -->
             <div class="step-panel active" data-step="0" role="tabpanel">
-                <p class="step-caption"><b>Figure 1.</b> Start with what you have: utility bills, interval data, drawings, audits, spec sheets, and field nameplate photos (web upload or SMS/MMS). The engine turns that pile into a structured, calibrated model of your building.</p>
+                <p class="step-caption"><b>Step 1: Ingest.</b> Start with what you have: utility bills, interval data, drawings, audits, spec sheets, and field nameplate photos (web upload or SMS/MMS). The engine turns that pile into a structured, calibrated model of your building.</p>
                 <div class="step-visual">
+                    <div class="mobile-flow" aria-hidden="true">
+                        <div class="mf-stage">
+                            <span class="mf-label">What you already have</span>
+                            <div class="mf-tags">
+                                <span>Utility bills</span>
+                                <span>Interval data</span>
+                                <span>Drawings</span>
+                                <span>Audits</span>
+                                <span>Spec sheets</span>
+                                <span>Nameplate photos</span>
+                            </div>
+                        </div>
+                        <div class="mf-arrow">&darr;</div>
+                        <div class="mf-engine">
+                            <img src="images/numbuco_anim.gif" width="56" height="56" alt="">
+                            <div>
+                                <strong>Numerical Engine</strong>
+                                <span>Parses, reconciles, and calibrates physics</span>
+                            </div>
+                        </div>
+                        <div class="mf-arrow">&darr;</div>
+                        <div class="mf-stage mf-stage-out">
+                            <span class="mf-label">Structured building model</span>
+                            <div class="mf-grid">
+                                <div><strong>Envelope</strong><span>Glazing &amp; wall U-values</span></div>
+                                <div><strong>Central plant</strong><span>Chillers, boilers, pumps</span></div>
+                                <div><strong>Air side</strong><span>AHUs, fans &amp; schedules</span></div>
+                                <div><strong>Loads</strong><span>Lighting &amp; occupancy</span></div>
+                            </div>
+                        </div>
+                    </div>
                     <svg class="ingest-svg" viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Unstructured documents flow into the engine and come out as a structured building model: windows, occupants, lighting and equipment landing on each floor">
                         <defs>
                             <path id="fp1" d="M72,52  C 180,60  250,150 298,188" fill="none"/>
@@ -219,7 +250,7 @@
 
             <!-- Step 2: Question -->
             <div class="step-panel" data-step="1" role="tabpanel">
-                <p class="step-caption"><b>Figure 2.</b> The model flags what it's unsure of and asks the questions that would change the answer.</p>
+                <p class="step-caption"><b>Step 2: Question.</b> The model flags what it's unsure of and asks the questions that would change the answer.</p>
                 <div class="scene-stage">
                     <div class="engine-core">
                         <img src="images/numbuco_anim.gif" alt="The Numerical Engine">
@@ -264,7 +295,29 @@
 
             <!-- Step 3: Refine -->
             <div class="step-panel" data-step="2" role="tabpanel">
-                <p class="step-caption"><b>Figure 3.</b> Then we measure where it counts. Quarterly site visits, data loggers, or targeted sensors are deployed where the model shows uncertainty moves the financial decision.</p>
+                <p class="step-caption"><b>Step 3: Measure.</b> Then we measure where it counts. Quarterly site visits, data loggers, or targeted sensors are deployed where the model shows uncertainty moves the financial decision.</p>
+                <div class="mobile-flow" aria-hidden="true">
+                    <div class="mf-stage">
+                        <div class="mf-head">
+                            <span class="mf-label">Targeted field inputs</span>
+                            <span class="mf-live"><span class="mf-dot"></span>Real-time</span>
+                        </div>
+                        <div class="mf-grid">
+                            <div><strong>BMS</strong><span>Live control &amp; trend data</span></div>
+                            <div><strong>Meters</strong><span>Utility &amp; submeter reads</span></div>
+                            <div><strong>Loggers</strong><span>Targeted on-site sensors</span></div>
+                            <div><strong>Site visits</strong><span>Quarterly engineering checks</span></div>
+                        </div>
+                    </div>
+                    <div class="mf-arrow">&darr;</div>
+                    <div class="mf-engine">
+                        <img src="images/numbuco_anim.gif" width="56" height="56" alt="">
+                        <div>
+                            <strong>Calibrated Physics Model</strong>
+                            <span>Tightens uncertainty bands where capital is at stake</span>
+                        </div>
+                    </div>
+                </div>
                 <svg class="live-svg" viewBox="0 0 800 250" xmlns="http://www.w3.org/2000/svg">
                     <defs>
                         <path id="W1" d="M112,42  C 260,42  380,125 510,125" fill="none"/>
@@ -331,7 +384,7 @@
 
             <!-- Step 4: Decide -->
             <div class="step-panel" data-step="3" role="tabpanel">
-                <p class="step-caption"><b>Figure 4.</b> Decide, share, and execute: what to do, what it costs, what it saves, and which incentives apply, with exportable engineering briefs (shareable links, PDFs, scheduled updates) and one-click handoffs to vetted execution partners.</p>
+                <p class="step-caption"><b>Step 4: Decide.</b> Decide, share, and execute: what to do, what it costs, what it saves, and which incentives apply, with exportable engineering briefs (shareable links, PDFs, scheduled updates) and one-click handoffs to vetted execution partners.</p>
                 <div class="scene-stage">
                     <div class="engine-core">
                         <img src="images/numbuco_anim.gif" alt="The Numerical Engine">
@@ -366,8 +419,8 @@
     </section>
 
     <section class="sec" id="pricing">
-        <h2 class="sh"><span class="num">3.0</span>Service tiers</h2>
-        <p class="tcap"><b>Table 1.</b> Tiers and fees per site. Every tier includes a calibrated model and shareable source-cited briefs; Real adds quarterly measurement and real-time data.</p>
+        <h2 class="sh">Service tiers</h2>
+        <p class="tcap">Tiers and fees per site. Every tier includes a calibrated model and shareable source-cited briefs; Real adds quarterly measurement and real-time data.</p>
         <table class="r tiers-table">
             <thead>
                 <tr><th>Tier</th><th>Basis</th><th>Includes</th><th class="n">Fee</th></tr>
@@ -375,8 +428,8 @@
             <tbody>
                 <tr class="hl">
                     <td class="tier-name"><span class="tier-glyph">&#x211A;</span>Rational</td>
-                    <td>Existing data. Self-serve, no hardware, no site visit.</td>
-                    <td>
+                    <td class="tier-basis">Existing data. Self-serve, no hardware, no site visit.</td>
+                    <td class="tier-includes">
                         <ul>
                             <li>Conversational &ldquo;Talk to Your Building&rdquo; workspace (web Q&amp;A, deep multi-step investigations, SMS/MMS field photo intake)</li>
                             <li>Calibrated physics model built from bills, interval data, drawings, audits, and nameplate photos</li>
@@ -388,13 +441,13 @@
                     <td class="n price">
                         <span class="price-line">$250 / site &middot; mo</span>
                         <span class="price-line">$2,500 / site &middot; yr</span>
-                        <span class="price-alt">or $0 out-of-pocket via supply financing<sup>1</sup></span>
+                        <span class="price-alt">or <strong>$0 out-of-pocket</strong> via supply financing (New York State only)<sup>1</sup></span>
                     </td>
                 </tr>
                 <tr>
                     <td class="tier-name"><span class="tier-glyph">&#x211D;</span>Real</td>
-                    <td>Everything in Rational, plus the building measured on a regular cadence. (<a href="mailto:sales@numericalbuilding.com?subject=Numerical%20Real">Talk to sales</a>)</td>
-                    <td>
+                    <td class="tier-basis">Everything in Rational, plus the building measured on a regular cadence. (<a href="mailto:sales@numericalbuilding.com?subject=Numerical%20Real">Talk to sales</a>)</td>
+                    <td class="tier-includes">
                         <ul>
                             <li>Four site visits a year (40 on-site engineering hours), with a one-page engineering readout after each</li>
                             <li>Real-time data from loggers we install</li>
@@ -406,27 +459,27 @@
                 </tr>
                 <tr>
                     <td class="tier-name"><span class="tier-glyph">&#x2102;</span>Complex</td>
-                    <td>Portfolios, central plants, custom utility/program M&amp;V, or API and vendor deployments.</td>
-                    <td>Scoped to the job, including Partner API access and custom engineering modeling. <a href="mailto:sales@numericalbuilding.com?subject=Numerical%20Complex">Contact sales</a></td>
-                    <td class="n price">Scoped</td>
+                    <td class="tier-basis">Portfolios, central plants, custom utility/program M&amp;V, or API and vendor deployments.</td>
+                    <td class="tier-includes">Scoped to the job, including Partner API access and custom engineering modeling. <a href="mailto:sales@numericalbuilding.com?subject=Numerical%20Complex">Contact sales</a></td>
+                    <td class="n price"><span class="price-line">Scoped</span></td>
                 </tr>
             </tbody>
         </table>
 
-        <h3 class="subsh"><span class="num">3.1</span>Two ways to pay for Rational</h3>
+        <h3 class="subsh">Two ways to pay for Rational</h3>
         <div class="pay-options">
             <div class="pay-option">
-                <h4 class="pay-title">Direct card subscription</h4>
+                <h4 class="pay-title">Direct card subscription <span class="pay-geo">Nationwide</span></h4>
                 <p>$250 / site &middot; mo or $2,500 / site &middot; yr (two months free on annual). Instant activation, cancel anytime.</p>
             </div>
             <div class="pay-option">
-                <h4 class="pay-title">0% on-bill supply financing ($0 out-of-pocket, deregulated markets)</h4>
-                <p>Authorize a competitive energy supply price-to-compare bid online (e-signed LoE in minutes). Fund your $3,000 / site &middot; yr Rational subscription directly through your electricity or gas supply contract, with zero software line item on your operating budget and zero obligation to switch if your current rate beats the market.</p>
+                <h4 class="pay-title">0% on-bill supply financing <span class="pay-geo pay-geo-nys">New York State only</span></h4>
+                <p><strong>$0 out-of-pocket, currently available for commercial buildings in New York State only.</strong> Authorize a competitive energy supply price-to-compare bid online (e-signed LoE in minutes) to fund your $3,000 / site &middot; yr Rational subscription directly through your electricity or gas supply contract, with zero software line item on your operating budget and zero obligation to switch if your current rate beats the market.</p>
             </div>
         </div>
 
         <ol class="notes">
-            <li>Supply-funded Rational covers the $3,000 / site &middot; yr standard fee at 0% via an eligible deregulated electric or natural-gas supply contract; commercial eligibility varies by market and load size. Direct card billing is $250 / mo or $2,500 / yr per site.</li>
+            <li>Supply-funded Rational is currently available in New York State only. It covers the $3,000 / site &middot; yr standard fee at 0% via an eligible New York electric or natural-gas supply contract; commercial eligibility varies by utility territory and load size. Direct card billing ($250 / mo or $2,500 / yr per site) is available nationwide.</li>
             <li>Site Characterization is typically $9,500 per new Real site, waived with a 24-month commitment (year one prepaid).</li>
             <li>Source-cited reports can be shared via link (no login required for recipients), exported to PDF, and scheduled on every tier.</li>
             <li>Model outputs are engineering planning estimates. We don't file benchmarking or compliance submissions on your behalf, and we don't guarantee savings, incentive awards, or compliance outcomes.</li>
@@ -434,7 +487,7 @@
     </section>
 
     <section class="sec">
-        <h2 class="sh"><span class="num">4.0</span>Principles</h2>
+        <h2 class="sh">Principles</h2>
         <p>Work with what you have, and measure what matters. Software should reflect the building as it actually is, and it shouldn't take your time or attention. Every interaction is guided by a core question:</p>
         <ol class="question-ladder">
             <li>What do you want to know?</li>
@@ -449,7 +502,7 @@
     </section>
 
     <section class="sec">
-        <h2 class="sh"><span class="num">5.0</span>Who it serves</h2>
+        <h2 class="sh">Who it serves</h2>
         <div class="section-cards">
             <div class="section-card"><h3>Vendors</h3></div>
             <div class="section-card"><h3>Asset owners</h3></div>
